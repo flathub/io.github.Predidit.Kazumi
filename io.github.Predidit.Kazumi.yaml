@@ -22,8 +22,8 @@ modules:
     buildsystem: simple
     sources:
       - type: file
-        url: https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_linux_2.5.0_amd64.deb
-        sha256: 857c4271064c7603fc07608e3cafc514598e3f6cde3985b66db7e59a49e6e849
+        url: https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_linux_2.5.1_amd64.deb
+        sha256: d0cc5a3efed49b64ece69b37ac59c7b744522931cf9c81a5626f4e330f12c0f4
         only-arches: [x86_64]
         dest-filename: Kazumi.deb
         x-checker-data:
@@ -33,8 +33,8 @@ modules:
           url-query: .assets[] | select(.name | contains("linux") and contains("amd64.deb"))
             | .browser_download_url
       - type: file
-        url: https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_linux_2.5.0_arm64.deb
-        sha256: bfaa754ffb158b08fb76660f579b6b293f369fe2afd8b35d2b4aa1aeaf200a55
+        url: https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_linux_2.5.1_arm64.deb
+        sha256: 2d604dab18ee33f48ad5b16f652a5024695e2c4069d67939eb5d32321059e977
         only-arches: [aarch64]
         dest-filename: Kazumi.deb
         x-checker-data:
